@@ -1,0 +1,5 @@
+[project]
+name = "testblog"
+version = "0.1.0"
+description = "A small Python web blog"
+requires-python = ">=3.10"
